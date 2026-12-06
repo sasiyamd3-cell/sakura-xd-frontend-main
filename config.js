@@ -49,7 +49,7 @@ export const config = {
 
   MODE: process.env.BOT_MODE || 'public',
 
-  SAKURA_DB_URI: process.env.SAKURA_DB_URI || 'mongodb+srv://ranux-session-db-2:devnath201011@session.xszlbbm.mongodb.net/',
+  SAKURA_DB_URI: process.env.SAKURA_DB_URI || 'mongodb+srv://herovimuvimu_db_user:6aKwpHpZM34o2Kf0@cluster0.v4q1fn8.mongodb.net/',
   SAKURA_DB_COUNT: process.env.SAKURA_DB_COUNT || 10,
 
   // 🔐 ADMIN PANEL
@@ -78,21 +78,21 @@ export const CHANNEL_URL = 'https://whatsapp.com/channel/0029VbAJE36E50UhXhxcPh2
 
 export const MONGO_URI =
   process.env.MONGO_URI ||
-  'mongodb+srv://ranux:531531@cluster0.elnaxev.mongodb.net/';
+  'mongodb+srv://herovimuvimu_db_user:6aKwpHpZM34o2Kf0@cluster0.v4q1fn8.mongodb.net/';
 
 export const MONGO_DB =
   process.env.MONGO_DB || 'SAKURADB';
 
 export const SETTINGS_URI =
   process.env.SETTINGS_URI ||
-  'mongodb+srv://ranux:531531@cluster0.elnaxev.mongodb.net/';
+  'mongodb+srv://herovimuvimu_db_user:jA9fT4wdp231lLGX@cluster0.elwnbbz.mongodb.net/';
 
 export const SETTINGS_DB =
   process.env.SETTINGS_DB || 'SETTINGSDB';
 
 export const COMMENT_URL =
   process.env.COMMENT_URL ||
-  'mongodb+srv://ranux-session-db-2:devnath201011@session.xszlbbm.mongodb.net/';
+  'mongodb+srv://herovimuvimu_db_user:jA9fT4wdp231lLGX@cluster0.elwnbbz.mongodb.net/';
 
 export const COMMENT_DB =
   process.env.COMMENT_DB || 'COMMENTSDB';
